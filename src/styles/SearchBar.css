@@ -1,0 +1,176 @@
+/* ===========================
+   SEARCH WRAPPER
+=========================== */
+
+.search-wrapper{
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+/* ===========================
+   SEARCH BOX
+=========================== */
+
+.search-box{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+.search-box input{
+
+    width:420px;
+
+    padding:18px 22px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    color:white;
+
+    font-size:18px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    transition:.3s;
+
+}
+
+.search-box input::placeholder{
+
+    color:rgba(255,255,255,.75);
+
+}
+
+.search-box input:focus{
+
+    border:1px solid #4da3ff;
+
+    box-shadow:0 0 15px rgba(77,163,255,.5);
+
+}
+
+/* ===========================
+   SEARCH BUTTON
+=========================== */
+
+.search-btn{
+
+    padding:18px 30px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#1677ff;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-btn:hover{
+
+    background:#0f5fd6;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   LOCATION BUTTON
+=========================== */
+
+.location-btn{
+
+    padding:16px 28px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    transition:.3s;
+
+}
+
+.location-btn:hover{
+
+    background:rgba(255,255,255,.25);
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.search-box{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.search-box input{
+
+    width:90%;
+
+}
+
+.search-btn{
+
+    width:90%;
+
+}
+
+.location-btn{
+
+    width:90%;
+
+}
+
+}
